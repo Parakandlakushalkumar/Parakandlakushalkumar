@@ -27,7 +27,7 @@
     <text x="48" y="120" fill="#38BDF8">"role"</text><text x="108" y="120" fill="#E2E8F0">: "Full-Stack Dev &amp; AI/CV Engineer (Final-Year CSE)",</text>
     <text x="48" y="144" fill="#38BDF8">"stack"</text><text x="116" y="144" fill="#E2E8F0">: ["React", "Node.js", "MongoDB", "TS", "PyTorch", "YOLO"],</text>
     <text x="48" y="168" fill="#38BDF8">"flagship"</text><text x="142" y="168" fill="#00E5CC">: "RoadGuard AI — Pothole Detection + GIS + Driver Alerts",</text>
-    <text x="48" y="192" fill="#38BDF8">"live_apps"</text><text x="150" y="192" fill="#E2E8F0">: ["Portfolio", "AuraFit", "Rural Education Game"],</text>
+    <text x="48" y="192" fill="#38BDF8">"main_apps"</text><text x="150" y="192" fill="#E2E8F0">: ["AgriSmart", "Portfolio", "Rural Education Game"],</text>
     <text x="48" y="216" fill="#38BDF8">"exploring"</text><text x="150" y="216" fill="#E2E8F0">: "Edge TFLite/ONNX Quantization • Android • MLOps"</text>
     <text x="26" y="240" fill="#94A3B8">}</text>
     <text x="26" y="264" fill="#00E5CC">$ _</text>
