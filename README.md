@@ -20,8 +20,8 @@
   <a href="https://github.com/Parakandlakushalkumar/Final-Year-Project-BY-TRIO">
     <img src="https://img.shields.io/badge/ROADGUARD%20AI-0B2545?style=for-the-badge&logo=pytorch&logoColor=white" alt="RoadGuard AI"/>
   </a>
-  <a href="https://aurafitfront.onrender.com/">
-    <img src="https://img.shields.io/badge/AURAFIT%20LIVE-134074?style=for-the-badge&logo=javascript&logoColor=white" alt="AuraFit"/>
+  <a href="https://github.com/Parakandlakushalkumar/AGGRISMART_Main">
+    <img src="https://img.shields.io/badge/AGRISMART%20MAIN-134074?style=for-the-badge&logo=javascript&logoColor=white" alt="AgriSmart"/>
   </a>
   <a href="https://digital-gaming-website-for-rural-ed.vercel.app/">
     <img src="https://img.shields.io/badge/RURAL%20EDU%20GAME-0E7490?style=for-the-badge&logo=vercel&logoColor=white" alt="Rural Edu Game"/>
@@ -68,10 +68,10 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>💪 <a href="https://github.com/Parakandlakushalkumar/AuraFit">AuraFit</a></h4>
-      <p>Full-stack fitness application deployed live on Render.</p>
-      <p><b>Live:</b> <a href="https://aurafitfront.onrender.com/">aurafitfront.onrender.com</a></p>
-      <p><code>JavaScript</code> <code>React</code> <code>Node.js</code> <code>Render</code></p>
+      <h4>🌱 <a href="https://github.com/Parakandlakushalkumar/AGGRISMART_Main">AgriSmart — Main Project</a></h4>
+      <p>Primary full-stack smart agriculture web platform designed for modern, data-driven farming workflows.</p>
+      <p><b>Repo:</b> <a href="https://github.com/Parakandlakushalkumar/AGGRISMART_Main">AGGRISMART_Main</a></p>
+      <p><code>JavaScript</code> <code>Full-Stack</code> <code>AgriTech</code></p>
     </td>
     <td width="50%" valign="top">
       <h4>🎓 <a href="https://github.com/Parakandlakushalkumar/Digital-Gaming-Website_for-Rural-Education1">Digital Gaming for Rural Education</a></h4>
@@ -87,9 +87,10 @@
       <p><code>TypeScript</code> <code>Multiplayer</code> <code>Game Logic</code></p>
     </td>
     <td width="50%" valign="top">
-      <h4>🌱 <a href="https://github.com/Parakandlakushalkumar/AGGRISMART_Main">AgriSmart</a></h4>
-      <p>Full-stack smart agriculture web solution.</p>
-      <p><code>JavaScript</code> <code>Full-Stack</code> <code>AgriTech</code></p>
+      <h4>💪 <a href="https://github.com/Parakandlakushalkumar/AuraFit">AuraFit</a></h4>
+      <p>Full-stack fitness application deployed live on Render.</p>
+      <p><b>Live:</b> <a href="https://aurafitfront.onrender.com/">aurafitfront.onrender.com</a></p>
+      <p><code>JavaScript</code> <code>React</code> <code>Node.js</code> <code>Render</code></p>
     </td>
   </tr>
 </table>
