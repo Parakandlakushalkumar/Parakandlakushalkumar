@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 280" width="880" height="280">
+  <defs>
+    <linearGradient id="tbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050B16"/>
+      <stop offset="100%" stop-color="#0D1E36"/>
+    </linearGradient>
+    <linearGradient id="borderG" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00A896"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#00A896"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="876" height="276" rx="14" fill="url(#tbg)" stroke="url(#borderG)" stroke-width="1.8">
+    <animate attributeName="stroke-opacity" values="0.6;1;0.6" dur="4s" repeatCount="indefinite"/>
+  </rect>
+  <!-- Title Bar -->
+  <path d="M2 16 Q2 2 16 2 H864 Q878 2 878 16 V38 H2 Z" fill="#0B192E"/>
+  <circle cx="24" cy="20" r="6" fill="#FF5F56"/>
+  <circle cx="46" cy="20" r="6" fill="#FFBD2E"/>
+  <circle cx="68" cy="20" r="6" fill="#27C93F"/>
+  <text x="440" y="24" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, Consolas, monospace" font-size="12">kushal@vfstr — bash — whoami.sh</text>
+
+  <!-- Animated Terminal Content -->
+  <g font-family="JetBrains Mono, Consolas, monospace" font-size="13.5">
+    <text x="26" y="68" fill="#00E5CC">$ cat profile.json</text>
+    <text x="26" y="96" fill="#94A3B8">{</text>
+    <text x="48" y="120" fill="#38BDF8">"role"</text><text x="108" y="120" fill="#E2E8F0">: "Full-Stack Dev &amp; AI/CV Engineer (Final-Year CSE)",</text>
+    <text x="48" y="144" fill="#38BDF8">"stack"</text><text x="116" y="144" fill="#E2E8F0">: ["React", "Node.js", "MongoDB", "TS", "PyTorch", "YOLO"],</text>
+    <text x="48" y="168" fill="#38BDF8">"flagship"</text><text x="142" y="168" fill="#00E5CC">: "RoadGuard AI — Pothole Detection + GIS + Driver Alerts",</text>
+    <text x="48" y="192" fill="#38BDF8">"live_apps"</text><text x="150" y="192" fill="#E2E8F0">: ["Portfolio", "AuraFit", "Rural Education Game"],</text>
+    <text x="48" y="216" fill="#38BDF8">"exploring"</text><text x="150" y="216" fill="#E2E8F0">: "Edge TFLite/ONNX Quantization • Android • MLOps"</text>
+    <text x="26" y="240" fill="#94A3B8">}</text>
+    <text x="26" y="264" fill="#00E5CC">$ _</text>
+    <rect x="44" y="250" width="9" height="16" fill="#00E5CC">
+      <animate attributeName="opacity" values="1;0;1" dur="1.0s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
